@@ -16,8 +16,8 @@
     "react-dom": "~18.3.1"
   },
   "engines": {
-    "node": ">= 26.15.1",
-    "npm": ">= 11.21.0"
+    "node": ">= 24.0.0",
+    "npm": ">= 10.8.0"
   },
   "devDependencies": {
     "@aws-amplify/backend": "~1.19.0",
